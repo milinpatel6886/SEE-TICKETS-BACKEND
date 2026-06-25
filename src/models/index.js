@@ -1,0 +1,16 @@
+module.exports = {
+  User: require('./user/User'),
+  Event: require('./event/Event'),
+  Artist: require('./artist/Artist'),
+  EventSchedule: require('./event/EventSchedule'),
+  EventGuide: require('./event/EventGuide'),
+  TicketCategory: require('./tickets/TicketCategory'),
+  Booking: require('./booking/Booking'),
+  Ticket: require('./tickets/Ticket'),
+  TicketScanner: require('./tickets/TicketScanner'),
+  ScannerInvitation: require('./scanner/ScannerInvitation'),
+  ScanLog: require('./scanner/ScanLog'),
+  TicketReminder: require('./tickets/TicketReminder'),
+  EventArchive: require('./event/EventArchive'),
+  Notification: require('./notification/Notification'),
+};
